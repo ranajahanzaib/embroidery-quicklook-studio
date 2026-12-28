@@ -1,33 +1,29 @@
-name: CI
+name: Native checks
 
+# Self-hosted runners execute trusted repository code only.
 on:
   push:
     branches: [main]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
-    runs-on: ubuntu-latest
-
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, macOS, hoop-preview-xcode-27]
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      # Uncomment and adjust the steps below to match your project's setup
-
-      # - name: Install dependencies
-      #   run: npm ci
-
-      # - name: Lint
-      #   run: npm run lint
-
-      # - name: Run tests
-      #   run: npm test
-
-      # - name: Build
-      #   run: npm run build
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify toolchain
+        run: |
+          xcodebuild -version
+          xcrun swift --version
+      - name: Core tests
+        run: swift test --package-path Packages/EmbroideryCore
+      - name: Hoop catalog tests
+        run: swift test --package-path Packages/HoopCatalog
+      - name: macOS build
+        run: xcodebuild -project HoopPreview.xcodeproj -scheme HoopPreviewMac -configuration Release CODE_SIGNING_ALLOWED=NO build
+      - name: iPad build
+        run: xcodebuild -project HoopPreview.xcodeproj -scheme HoopPreviewiPad -sdk iphonesimulator CODE_SIGNING_ALLOWED=NO build
