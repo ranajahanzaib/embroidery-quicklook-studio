@@ -1,0 +1,1024 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B261D37990DD475433A532F /* HoopCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 622CD0FC981E68BDAF082F12 /* HoopCatalog */; };
+		25BC7339D8B9E3C45EF49FE0 /* HoopCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 4B8BE1A8A8429676A94643E9 /* HoopCatalog */; };
+		37A6E3AA3255FDE0BBC8661E /* HoopCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = B961A54148B5330450E5BF52 /* HoopCatalog */; };
+		3CDD2C1B56AE0AF37022FAC5 /* InspectionServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4966CB04CB45236114A5BEE2 /* InspectionServices.swift */; };
+		460F63AC044CFBA39BED5505 /* PreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C5A0447A6CC8CA7126A4C57 /* PreviewProvider.swift */; };
+		481B538FF169C42C6E217BA3 /* QuickLookPreview.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 709DB6FB88B3913608338D48 /* QuickLookPreview.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		482182E3FAC31E81518E6128 /* EmbroideryCore in Frameworks */ = {isa = PBXBuildFile; productRef = AC453BCCD430DE3D31CF3CDC /* EmbroideryCore */; };
+		601506DAA2926EF38F835182 /* EmbroideryCore in Frameworks */ = {isa = PBXBuildFile; productRef = DDA9914C160946BC3205E0B5 /* EmbroideryCore */; };
+		627335301593561D3D989D5D /* EmbroideryRendering in Frameworks */ = {isa = PBXBuildFile; productRef = 56F11425DEC275073CE46678 /* EmbroideryRendering */; };
+		825499F2BD27A3013FEE4B4B /* HoopDesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = BE0256A375EFE204B8D2E3FB /* HoopDesignSystem */; };
+		86422BC2B639F2DD56065760 /* EmbroideryRendering in Frameworks */ = {isa = PBXBuildFile; productRef = C95959C2365E0336C23A73D9 /* EmbroideryRendering */; };
+		8946DE8F35DF9ACC698DBBC2 /* EmbroideryRendering in Frameworks */ = {isa = PBXBuildFile; productRef = EB45A529615B50852F84BA1F /* EmbroideryRendering */; };
+		905DF1C0FC9E05FFE47E47F6 /* WorkspaceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18A244DAD49B46F30F7CF74E /* WorkspaceTests.swift */; };
+		9107EEF0ABE441BB5B360B46 /* ThumbnailProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70175710B310F216EAF54180 /* ThumbnailProvider.swift */; };
+		A20D60D6ACB652427CA32728 /* WorkspaceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38AA29048A020B2F5B603F44 /* WorkspaceTests.swift */; };
+		A4FD7C2A5C985C43B81D93F8 /* HoopDesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = EFA0EF0161B3D3F169DA2F3E /* HoopDesignSystem */; };
+		AB90E3D13EF31459F1D51C20 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 046C2AAB015AF22E37499E46 /* Assets.xcassets */; };
+		AF8C0044518B9CE8D73C09F9 /* EmbroideryRendering in Frameworks */ = {isa = PBXBuildFile; productRef = 403343DD2DC3776BB7E73906 /* EmbroideryRendering */; };
+		B0CF2EA1F4311D64FCE30CA0 /* EmbroideryCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4EFD5670D5AF27B1D272AF49 /* EmbroideryCore */; };
+		C0D5F04A76CCAF14BEB34E5A /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 039E0D227A4ED800950A1152 /* LibraryView.swift */; };
+		D8F50680BBCCCA3A7983AFBE /* EmbroideryCore in Frameworks */ = {isa = PBXBuildFile; productRef = E34E74FF46B576A654543CDE /* EmbroideryCore */; };
+		DDD237F317131156A596AA66 /* DesignLibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D068FB3FD231E297EA7535E /* DesignLibraryViews.swift */; };
+		DF62EEE1B905975653204625 /* HoopCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 0F42EA06A74ED5B08E769B78 /* HoopCatalog */; };
+		EBD82DAFA5D800A56A8F8A74 /* HoopPreviewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 778B3CBA73DA72FBC1A91803 /* HoopPreviewApp.swift */; };
+		F0CF9FD3B52746A694830D85 /* LocalLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16053279F6BC26E262565D77 /* LocalLibrary.swift */; };
+		FD8A2AAE3394760F023C33CB /* QuickLookThumbnail.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 839FE96B84195A72E375EB47 /* QuickLookThumbnail.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FDEC285E2FF65EB49F64BE8C /* HoopPreviewPad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12698741592EE885684F9095 /* HoopPreviewPad.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		317B3311B6AE94BD04F8DD1D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 66E5DEF184004C09B29BF000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 06499766797EA57DF83C2B51;
+			remoteInfo = QuickLookThumbnail;
+		};
+		9CC05B1CD8288C45EDC50331 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 66E5DEF184004C09B29BF000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 325B49F4FC24C5427EABA884;
+			remoteInfo = HoopPreviewMac;
+		};
+		BC22F8C2CE2AF58EE6DC63EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 66E5DEF184004C09B29BF000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C7E12F378C461F3A05D58352;
+			remoteInfo = HoopPreviewiPad;
+		};
+		FCFE19A0C27F04972DF19334 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 66E5DEF184004C09B29BF000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1C00226D76EBA1DE3078F1BF;
+			remoteInfo = QuickLookPreview;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E59C4D39C6C65C1243E27143 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				481B538FF169C42C6E217BA3 /* QuickLookPreview.appex in Embed Foundation Extensions */,
+				FD8A2AAE3394760F023C33CB /* QuickLookThumbnail.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		010C4D9A8A017803E1FCFDE9 /* EmbroideryCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = EmbroideryCore; path = Packages/EmbroideryCore; sourceTree = SOURCE_ROOT; };
+		039E0D227A4ED800950A1152 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		046C2AAB015AF22E37499E46 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0A7E68C81DF0B6EA4CE0D774 /* HoopPreviewMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HoopPreviewMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B4C727AE54719667FCB36A5 /* HoopCatalog */ = {isa = PBXFileReference; lastKnownFileType = folder; name = HoopCatalog; path = Packages/HoopCatalog; sourceTree = SOURCE_ROOT; };
+		0C5A0447A6CC8CA7126A4C57 /* PreviewProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewProvider.swift; sourceTree = "<group>"; };
+		12698741592EE885684F9095 /* HoopPreviewPad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoopPreviewPad.swift; sourceTree = "<group>"; };
+		16053279F6BC26E262565D77 /* LocalLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalLibrary.swift; sourceTree = "<group>"; };
+		18A244DAD49B46F30F7CF74E /* WorkspaceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceTests.swift; sourceTree = "<group>"; };
+		235C925DFF3F66CC468C1D01 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		26DA4A78511A8AF1C7857978 /* HoopPreviewiPadUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HoopPreviewiPadUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		34C8CE452FF36C76978A8BB9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		38AA29048A020B2F5B603F44 /* WorkspaceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceTests.swift; sourceTree = "<group>"; };
+		4966CB04CB45236114A5BEE2 /* InspectionServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectionServices.swift; sourceTree = "<group>"; };
+		4E8BCFC8CCC13BCB9EE4A761 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		70175710B310F216EAF54180 /* ThumbnailProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailProvider.swift; sourceTree = "<group>"; };
+		709C735C327249435B1425EF /* HoopPreviewiPad.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HoopPreviewiPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		709DB6FB88B3913608338D48 /* QuickLookPreview.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = QuickLookPreview.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		778B3CBA73DA72FBC1A91803 /* HoopPreviewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoopPreviewApp.swift; sourceTree = "<group>"; };
+		839FE96B84195A72E375EB47 /* QuickLookThumbnail.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = QuickLookThumbnail.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C40CCD2FB36478CE0815E60 /* HoopPreviewMacUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HoopPreviewMacUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D068FB3FD231E297EA7535E /* DesignLibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignLibraryViews.swift; sourceTree = "<group>"; };
+		A0B7AC5CC06761D7D637B3B6 /* EmbroideryRendering */ = {isa = PBXFileReference; lastKnownFileType = folder; name = EmbroideryRendering; path = Packages/EmbroideryRendering; sourceTree = SOURCE_ROOT; };
+		B7593DC94C0EAEDC1F9A74EA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BE51C3E8EF393DDFA9F7CD25 /* HoopDesignSystem */ = {isa = PBXFileReference; lastKnownFileType = folder; name = HoopDesignSystem; path = Packages/HoopDesignSystem; sourceTree = SOURCE_ROOT; };
+		CDC494BB75CF62793F663915 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		09863EC70C7B3E09A7E7211F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				601506DAA2926EF38F835182 /* EmbroideryCore in Frameworks */,
+				627335301593561D3D989D5D /* EmbroideryRendering in Frameworks */,
+				25BC7339D8B9E3C45EF49FE0 /* HoopCatalog in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29C4B18B366EE2608E259496 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8F50680BBCCCA3A7983AFBE /* EmbroideryCore in Frameworks */,
+				8946DE8F35DF9ACC698DBBC2 /* EmbroideryRendering in Frameworks */,
+				37A6E3AA3255FDE0BBC8661E /* HoopCatalog in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5802EED7BA51B2FCBD12A301 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0CF2EA1F4311D64FCE30CA0 /* EmbroideryCore in Frameworks */,
+				86422BC2B639F2DD56065760 /* EmbroideryRendering in Frameworks */,
+				DF62EEE1B905975653204625 /* HoopCatalog in Frameworks */,
+				825499F2BD27A3013FEE4B4B /* HoopDesignSystem in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE8CB421E8DB7743AB458023 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				482182E3FAC31E81518E6128 /* EmbroideryCore in Frameworks */,
+				AF8C0044518B9CE8D73C09F9 /* EmbroideryRendering in Frameworks */,
+				0B261D37990DD475433A532F /* HoopCatalog in Frameworks */,
+				A4FD7C2A5C985C43B81D93F8 /* HoopDesignSystem in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		023CB5E569C46C4572191112 /* QuickLookThumbnail */ = {
+			isa = PBXGroup;
+			children = (
+				B7593DC94C0EAEDC1F9A74EA /* Info.plist */,
+				70175710B310F216EAF54180 /* ThumbnailProvider.swift */,
+			);
+			name = QuickLookThumbnail;
+			path = Extensions/QuickLookThumbnail;
+			sourceTree = "<group>";
+		};
+		1FAA13B7BA8EAD4E8EDB13BF /* QuickLookPreview */ = {
+			isa = PBXGroup;
+			children = (
+				34C8CE452FF36C76978A8BB9 /* Info.plist */,
+				0C5A0447A6CC8CA7126A4C57 /* PreviewProvider.swift */,
+			);
+			name = QuickLookPreview;
+			path = Extensions/QuickLookPreview;
+			sourceTree = "<group>";
+		};
+		23D33E76A2CDAFA0E5B53578 /* HoopPreviewMacUITests */ = {
+			isa = PBXGroup;
+			children = (
+				38AA29048A020B2F5B603F44 /* WorkspaceTests.swift */,
+			);
+			name = HoopPreviewMacUITests;
+			path = Tests/HoopPreviewMacUITests;
+			sourceTree = "<group>";
+		};
+		3E404F21DA22E9B7520EDF61 /* HoopPreviewiPad */ = {
+			isa = PBXGroup;
+			children = (
+				12698741592EE885684F9095 /* HoopPreviewPad.swift */,
+				4E8BCFC8CCC13BCB9EE4A761 /* Info.plist */,
+			);
+			name = HoopPreviewiPad;
+			path = Apps/HoopPreviewiPad;
+			sourceTree = "<group>";
+		};
+		795BBAA906C75AADC2D514AF /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				010C4D9A8A017803E1FCFDE9 /* EmbroideryCore */,
+				A0B7AC5CC06761D7D637B3B6 /* EmbroideryRendering */,
+				0B4C727AE54719667FCB36A5 /* HoopCatalog */,
+				BE51C3E8EF393DDFA9F7CD25 /* HoopDesignSystem */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		BE77741F0CFECF97892614B8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				709C735C327249435B1425EF /* HoopPreviewiPad.app */,
+				26DA4A78511A8AF1C7857978 /* HoopPreviewiPadUITests.xctest */,
+				0A7E68C81DF0B6EA4CE0D774 /* HoopPreviewMac.app */,
+				9C40CCD2FB36478CE0815E60 /* HoopPreviewMacUITests.xctest */,
+				709DB6FB88B3913608338D48 /* QuickLookPreview.appex */,
+				839FE96B84195A72E375EB47 /* QuickLookThumbnail.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C5885AFBBA0ED4368243405D /* HoopPreviewiPadUITests */ = {
+			isa = PBXGroup;
+			children = (
+				18A244DAD49B46F30F7CF74E /* WorkspaceTests.swift */,
+			);
+			name = HoopPreviewiPadUITests;
+			path = Tests/HoopPreviewiPadUITests;
+			sourceTree = "<group>";
+		};
+		E3D98B6D75B6EDBADF7D0D3D /* HoopPreviewMac */ = {
+			isa = PBXGroup;
+			children = (
+				CDC494BB75CF62793F663915 /* App.entitlements */,
+				046C2AAB015AF22E37499E46 /* Assets.xcassets */,
+				9D068FB3FD231E297EA7535E /* DesignLibraryViews.swift */,
+				778B3CBA73DA72FBC1A91803 /* HoopPreviewApp.swift */,
+				235C925DFF3F66CC468C1D01 /* Info.plist */,
+				4966CB04CB45236114A5BEE2 /* InspectionServices.swift */,
+				039E0D227A4ED800950A1152 /* LibraryView.swift */,
+				16053279F6BC26E262565D77 /* LocalLibrary.swift */,
+			);
+			name = HoopPreviewMac;
+			path = Apps/HoopPreviewMac;
+			sourceTree = "<group>";
+		};
+		FA1BD003B214168135851CC2 = {
+			isa = PBXGroup;
+			children = (
+				3E404F21DA22E9B7520EDF61 /* HoopPreviewiPad */,
+				C5885AFBBA0ED4368243405D /* HoopPreviewiPadUITests */,
+				E3D98B6D75B6EDBADF7D0D3D /* HoopPreviewMac */,
+				23D33E76A2CDAFA0E5B53578 /* HoopPreviewMacUITests */,
+				795BBAA906C75AADC2D514AF /* Packages */,
+				1FAA13B7BA8EAD4E8EDB13BF /* QuickLookPreview */,
+				023CB5E569C46C4572191112 /* QuickLookThumbnail */,
+				BE77741F0CFECF97892614B8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		06499766797EA57DF83C2B51 /* QuickLookThumbnail */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 79A1D03B6966582F608B1941 /* Build configuration list for PBXNativeTarget "QuickLookThumbnail" */;
+			buildPhases = (
+				24B20DA63650182A634E7311 /* Sources */,
+				29C4B18B366EE2608E259496 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuickLookThumbnail;
+			packageProductDependencies = (
+				E34E74FF46B576A654543CDE /* EmbroideryCore */,
+				EB45A529615B50852F84BA1F /* EmbroideryRendering */,
+				B961A54148B5330450E5BF52 /* HoopCatalog */,
+			);
+			productName = QuickLookThumbnail;
+			productReference = 839FE96B84195A72E375EB47 /* QuickLookThumbnail.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		1C00226D76EBA1DE3078F1BF /* QuickLookPreview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F85D7A64D490FC76B55C623C /* Build configuration list for PBXNativeTarget "QuickLookPreview" */;
+			buildPhases = (
+				DB6AE4F29E358DCFDE98ED10 /* Sources */,
+				09863EC70C7B3E09A7E7211F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuickLookPreview;
+			packageProductDependencies = (
+				DDA9914C160946BC3205E0B5 /* EmbroideryCore */,
+				56F11425DEC275073CE46678 /* EmbroideryRendering */,
+				4B8BE1A8A8429676A94643E9 /* HoopCatalog */,
+			);
+			productName = QuickLookPreview;
+			productReference = 709DB6FB88B3913608338D48 /* QuickLookPreview.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		2165B3DA84EF60E81F2CB8AD /* HoopPreviewiPadUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0003EB95239BFE16B69C101A /* Build configuration list for PBXNativeTarget "HoopPreviewiPadUITests" */;
+			buildPhases = (
+				01B12E96BAC573689BDF6873 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8BE6E3FE30D17EC0CE299840 /* PBXTargetDependency */,
+			);
+			name = HoopPreviewiPadUITests;
+			packageProductDependencies = (
+			);
+			productName = HoopPreviewiPadUITests;
+			productReference = 26DA4A78511A8AF1C7857978 /* HoopPreviewiPadUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		325B49F4FC24C5427EABA884 /* HoopPreviewMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEB58EAA16EF09C1D15C11FA /* Build configuration list for PBXNativeTarget "HoopPreviewMac" */;
+			buildPhases = (
+				0C885CBF49A966D5F2370572 /* Sources */,
+				36EB636C3C915CBE48C2D365 /* Resources */,
+				EE8CB421E8DB7743AB458023 /* Frameworks */,
+				E59C4D39C6C65C1243E27143 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7E887ABABACD6400775F70D5 /* PBXTargetDependency */,
+				DE3FE2F8B0370A0EB8F8AE35 /* PBXTargetDependency */,
+			);
+			name = HoopPreviewMac;
+			packageProductDependencies = (
+				AC453BCCD430DE3D31CF3CDC /* EmbroideryCore */,
+				403343DD2DC3776BB7E73906 /* EmbroideryRendering */,
+				622CD0FC981E68BDAF082F12 /* HoopCatalog */,
+				EFA0EF0161B3D3F169DA2F3E /* HoopDesignSystem */,
+			);
+			productName = HoopPreviewMac;
+			productReference = 0A7E68C81DF0B6EA4CE0D774 /* HoopPreviewMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C7E12F378C461F3A05D58352 /* HoopPreviewiPad */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA6D9E1744147B6F307BF024 /* Build configuration list for PBXNativeTarget "HoopPreviewiPad" */;
+			buildPhases = (
+				826A6690DFDEA156D13DBCEE /* Sources */,
+				5802EED7BA51B2FCBD12A301 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HoopPreviewiPad;
+			packageProductDependencies = (
+				4EFD5670D5AF27B1D272AF49 /* EmbroideryCore */,
+				C95959C2365E0336C23A73D9 /* EmbroideryRendering */,
+				0F42EA06A74ED5B08E769B78 /* HoopCatalog */,
+				BE0256A375EFE204B8D2E3FB /* HoopDesignSystem */,
+			);
+			productName = HoopPreviewiPad;
+			productReference = 709C735C327249435B1425EF /* HoopPreviewiPad.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F5A319BEE14AA01DF27B22CA /* HoopPreviewMacUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F85010BB441B9CBADCC78D8B /* Build configuration list for PBXNativeTarget "HoopPreviewMacUITests" */;
+			buildPhases = (
+				4301C11D656BE85F8B3535EF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FF7E3AE4DE051B4690E4FF90 /* PBXTargetDependency */,
+			);
+			name = HoopPreviewMacUITests;
+			packageProductDependencies = (
+			);
+			productName = HoopPreviewMacUITests;
+			productReference = 9C40CCD2FB36478CE0815E60 /* HoopPreviewMacUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		66E5DEF184004C09B29BF000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					06499766797EA57DF83C2B51 = {
+						ProvisioningStyle = Automatic;
+					};
+					1C00226D76EBA1DE3078F1BF = {
+						ProvisioningStyle = Automatic;
+					};
+					2165B3DA84EF60E81F2CB8AD = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = C7E12F378C461F3A05D58352;
+					};
+					325B49F4FC24C5427EABA884 = {
+						ProvisioningStyle = Automatic;
+					};
+					C7E12F378C461F3A05D58352 = {
+						ProvisioningStyle = Automatic;
+					};
+					F5A319BEE14AA01DF27B22CA = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 325B49F4FC24C5427EABA884;
+					};
+				};
+			};
+			buildConfigurationList = 52FB6E188721E11243FC839D /* Build configuration list for PBXProject "HoopPreview" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FA1BD003B214168135851CC2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A31E49538DDD9F489E1A3C76 /* XCLocalSwiftPackageReference "Packages/EmbroideryCore" */,
+				015DB5E7DD921195E4F0D3B5 /* XCLocalSwiftPackageReference "Packages/EmbroideryRendering" */,
+				2E811DCF8A21723C36E898A1 /* XCLocalSwiftPackageReference "Packages/HoopCatalog" */,
+				7270C35AAAC3A2E99BF4E6AE /* XCLocalSwiftPackageReference "Packages/HoopDesignSystem" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BE77741F0CFECF97892614B8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				325B49F4FC24C5427EABA884 /* HoopPreviewMac */,
+				1C00226D76EBA1DE3078F1BF /* QuickLookPreview */,
+				06499766797EA57DF83C2B51 /* QuickLookThumbnail */,
+				C7E12F378C461F3A05D58352 /* HoopPreviewiPad */,
+				F5A319BEE14AA01DF27B22CA /* HoopPreviewMacUITests */,
+				2165B3DA84EF60E81F2CB8AD /* HoopPreviewiPadUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		36EB636C3C915CBE48C2D365 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB90E3D13EF31459F1D51C20 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		01B12E96BAC573689BDF6873 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				905DF1C0FC9E05FFE47E47F6 /* WorkspaceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0C885CBF49A966D5F2370572 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DDD237F317131156A596AA66 /* DesignLibraryViews.swift in Sources */,
+				EBD82DAFA5D800A56A8F8A74 /* HoopPreviewApp.swift in Sources */,
+				3CDD2C1B56AE0AF37022FAC5 /* InspectionServices.swift in Sources */,
+				C0D5F04A76CCAF14BEB34E5A /* LibraryView.swift in Sources */,
+				F0CF9FD3B52746A694830D85 /* LocalLibrary.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24B20DA63650182A634E7311 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9107EEF0ABE441BB5B360B46 /* ThumbnailProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4301C11D656BE85F8B3535EF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20D60D6ACB652427CA32728 /* WorkspaceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		826A6690DFDEA156D13DBCEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FDEC285E2FF65EB49F64BE8C /* HoopPreviewPad.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB6AE4F29E358DCFDE98ED10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				460F63AC044CFBA39BED5505 /* PreviewProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7E887ABABACD6400775F70D5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1C00226D76EBA1DE3078F1BF /* QuickLookPreview */;
+			targetProxy = FCFE19A0C27F04972DF19334 /* PBXContainerItemProxy */;
+		};
+		8BE6E3FE30D17EC0CE299840 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C7E12F378C461F3A05D58352 /* HoopPreviewiPad */;
+			targetProxy = BC22F8C2CE2AF58EE6DC63EC /* PBXContainerItemProxy */;
+		};
+		DE3FE2F8B0370A0EB8F8AE35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 06499766797EA57DF83C2B51 /* QuickLookThumbnail */;
+			targetProxy = 317B3311B6AE94BD04F8DD1D /* PBXContainerItemProxy */;
+		};
+		FF7E3AE4DE051B4690E4FF90 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 325B49F4FC24C5427EABA884 /* HoopPreviewMac */;
+			targetProxy = 9CC05B1CD8288C45EDC50331 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D2B7750D2DEDDEB7F7608BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		0D72541A655DC72A29DB7423 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.pad.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HoopPreviewiPad;
+			};
+			name = Release;
+		};
+		11BF84DECD5B0982C5EC98AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/Extension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = Extensions/QuickLookThumbnail/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.mac.thumbnail;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		36AE56248DB17A6DAFF09F16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Apps/HoopPreviewiPad/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.pad;
+				PRODUCT_NAME = "Hoop Preview";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		51CE2D749617211351DF996C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.pad.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HoopPreviewiPad;
+			};
+			name = Debug;
+		};
+		5A0E1275B4F0473DC0C43B51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Apps/HoopPreviewMac/App.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Apps/HoopPreviewMac/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.mac;
+				PRODUCT_NAME = "Hoop Preview";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		93F599DFD7693CBB0F277A13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/Extension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = Extensions/QuickLookPreview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.mac.preview;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		9535B537F395CA7D280AEF57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/Extension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = Extensions/QuickLookThumbnail/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.mac.thumbnail;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		9A4BA7B905265E2A5AA4E856 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Apps/HoopPreviewMac/App.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Apps/HoopPreviewMac/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.mac;
+				PRODUCT_NAME = "Hoop Preview";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		9FC363E1B925B7F730BC047D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.mac.uitests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = HoopPreviewMac;
+			};
+			name = Release;
+		};
+		C30D6951516DA7E0D01CA13C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.mac.uitests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = HoopPreviewMac;
+			};
+			name = Debug;
+		};
+		D5B9407400E7A483E56A4D27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/Extension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = Extensions/QuickLookPreview/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.mac.preview;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		E23C814D3A89EA09E8D4298D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Apps/HoopPreviewiPad/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hooppreview.pad;
+				PRODUCT_NAME = "Hoop Preview";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		EDB02D8B508B92E1F5708BC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0003EB95239BFE16B69C101A /* Build configuration list for PBXNativeTarget "HoopPreviewiPadUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51CE2D749617211351DF996C /* Debug */,
+				0D72541A655DC72A29DB7423 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		52FB6E188721E11243FC839D /* Build configuration list for PBXProject "HoopPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDB02D8B508B92E1F5708BC1 /* Debug */,
+				0D2B7750D2DEDDEB7F7608BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		79A1D03B6966582F608B1941 /* Build configuration list for PBXNativeTarget "QuickLookThumbnail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				11BF84DECD5B0982C5EC98AD /* Debug */,
+				9535B537F395CA7D280AEF57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CEB58EAA16EF09C1D15C11FA /* Build configuration list for PBXNativeTarget "HoopPreviewMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A4BA7B905265E2A5AA4E856 /* Debug */,
+				5A0E1275B4F0473DC0C43B51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EA6D9E1744147B6F307BF024 /* Build configuration list for PBXNativeTarget "HoopPreviewiPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E23C814D3A89EA09E8D4298D /* Debug */,
+				36AE56248DB17A6DAFF09F16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F85010BB441B9CBADCC78D8B /* Build configuration list for PBXNativeTarget "HoopPreviewMacUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C30D6951516DA7E0D01CA13C /* Debug */,
+				9FC363E1B925B7F730BC047D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F85D7A64D490FC76B55C623C /* Build configuration list for PBXNativeTarget "QuickLookPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5B9407400E7A483E56A4D27 /* Debug */,
+				93F599DFD7693CBB0F277A13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		015DB5E7DD921195E4F0D3B5 /* XCLocalSwiftPackageReference "Packages/EmbroideryRendering" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/EmbroideryRendering;
+		};
+		2E811DCF8A21723C36E898A1 /* XCLocalSwiftPackageReference "Packages/HoopCatalog" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/HoopCatalog;
+		};
+		7270C35AAAC3A2E99BF4E6AE /* XCLocalSwiftPackageReference "Packages/HoopDesignSystem" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/HoopDesignSystem;
+		};
+		A31E49538DDD9F489E1A3C76 /* XCLocalSwiftPackageReference "Packages/EmbroideryCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/EmbroideryCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0F42EA06A74ED5B08E769B78 /* HoopCatalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HoopCatalog;
+		};
+		403343DD2DC3776BB7E73906 /* EmbroideryRendering */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EmbroideryRendering;
+		};
+		4B8BE1A8A8429676A94643E9 /* HoopCatalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HoopCatalog;
+		};
+		4EFD5670D5AF27B1D272AF49 /* EmbroideryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EmbroideryCore;
+		};
+		56F11425DEC275073CE46678 /* EmbroideryRendering */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EmbroideryRendering;
+		};
+		622CD0FC981E68BDAF082F12 /* HoopCatalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HoopCatalog;
+		};
+		AC453BCCD430DE3D31CF3CDC /* EmbroideryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EmbroideryCore;
+		};
+		B961A54148B5330450E5BF52 /* HoopCatalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HoopCatalog;
+		};
+		BE0256A375EFE204B8D2E3FB /* HoopDesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HoopDesignSystem;
+		};
+		C95959C2365E0336C23A73D9 /* EmbroideryRendering */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EmbroideryRendering;
+		};
+		DDA9914C160946BC3205E0B5 /* EmbroideryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EmbroideryCore;
+		};
+		E34E74FF46B576A654543CDE /* EmbroideryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EmbroideryCore;
+		};
+		EB45A529615B50852F84BA1F /* EmbroideryRendering */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EmbroideryRendering;
+		};
+		EFA0EF0161B3D3F169DA2F3E /* HoopDesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HoopDesignSystem;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 66E5DEF184004C09B29BF000 /* Project object */;
+}
