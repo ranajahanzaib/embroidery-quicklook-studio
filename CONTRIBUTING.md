@@ -1,46 +1,27 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Bug reports, format fixtures with clear licensing, and code contributions are
+welcome. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Use Xcode 27.3 and Swift 6.4.4. Open `HoopPreview.xcodeproj` to build the
+macOS and iPad apps. The project is generated from `project.yml` with XcodeGen.
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+Run the package tests before submitting a change.
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+```sh
+swift test --package-path Packages/EmbroideryCore
+swift test --package-path Packages/HoopCatalog
+```
 
-   ```bash
-   git checkout -b feature-name
-   ```
+The `HoopPreviewMac` and `HoopPreviewiPad` schemes also include UI tests.
+See [Testing](Docs/testing.md) for integration checks.
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+## Pull requests
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+Describe the behavior being changed and how it was verified. Include tests
+for parser changes and document the provenance and license of any fixtures.
+Use concise Conventional Commit messages when possible.
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
-
-6. **Push Changes**: Push your changes to your fork:
-
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Report vulnerabilities privately as described in [Security](.github/SECURITY.md).
