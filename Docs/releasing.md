@@ -11,5 +11,7 @@ Scripts/make-cask.sh. Commit the resulting cask to your Homebrew tap. Verify
 with `brew install --cask <tap>/hoop-preview`. The cask is intended for a
 third-party tap.
 
-CI requires a self-hosted macOS runner with Xcode 27.3 and Swift 6.4.4.
+CI runs on GitHub's `xcode-27` hosted macOS runner image. It verifies the
+installed Xcode and Swift toolchain, runs both Swift package test suites, and
+builds the macOS and iPad simulator apps.
 Simulator tests require a matching CoreSimulator installation and iPad runtime.

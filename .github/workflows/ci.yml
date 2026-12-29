@@ -1,6 +1,6 @@
 name: Native checks
 
-# Self-hosted runners execute trusted repository code only.
+# Use GitHub's Xcode 27 hosted image for native builds.
 on:
   push:
     branches: [main]
@@ -12,7 +12,7 @@ permissions:
 jobs:
   build:
     if: github.ref == 'refs/heads/main'
-    runs-on: [self-hosted, macOS, hoop-preview-xcode-27]
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Verify toolchain
